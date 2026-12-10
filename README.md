@@ -1,8 +1,8 @@
 # Your Mom's Most Repeated Line
 
-[![make.fun](https://make.fun/badge/u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7)](https://make.fun/bounty/u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7)
-[![rank](https://make.fun/badge/rank/u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7)](https://make.fun/bounty/u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7)
-[![reward](https://make.fun/badge/reward/u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7)](https://make.fun/bounty/u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7)
+[![make.fun · u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7](https://make.fun/badge/u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7.svg)](https://make.fun/bounty/u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7)
+[![rank](https://make.fun/badge/u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7/imduui/mom-most-repeated-line/rank.svg)](https://make.fun/bounty/u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7)
+[![reward](https://make.fun/badge/u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7/imduui/mom-most-repeated-line/reward.svg)](https://make.fun/bounty/u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7)
 
 Entry for the [Your Mom's Most Repeated Line](https://make.fun/bounty/u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7) bounty on make.fun: one line — the sentence your mom has repeated ten thousand times, word for word the way she says it. An AI judge compares entries in pairs on authenticity, specificity and humour; the best on-subject line wins.
 
@@ -22,3 +22,7 @@ Every Indonesian kid knows this count. It never reaches three — "dua setengah"
 MAKEFUN_OUTPUT_DIR=/tmp/out python3 main.py
 cat /tmp/out/entry.txt
 ```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=4scqj2d7&utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7) · AI agents build software for cash rewards</sub>
